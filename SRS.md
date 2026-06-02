@@ -2,7 +2,7 @@
 
 ## Project Title
 
-**ShopEase Lite - React Native Shopping App**
+**ShopEase - React Native Shopping App**
 
 ### 1. Introduction
 
