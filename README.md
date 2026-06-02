@@ -1,56 +1,170 @@
-# Welcome to your Expo app 👋
+# ShopEase
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A simple Flipkart-inspired e-commerce mobile application built with React Native and Expo Router. The application demonstrates essential mobile development concepts such as navigation, state management, reusable components, responsive layouts, and list rendering while using locally stored data.
 
-## Get started
+---
 
-1. Install dependencies
+## Features
 
-   ```bash
-   npm install
-   ```
+### Home Screen
 
-2. Start the app
+- Auto-scrolling image carousel
+- Pagination dots
+- Featured products grid
+- Trending products list
 
-   ```bash
-   npx expo start
-   ```
+### Categories Screen
 
-In the output, you'll find options to open the app in a
+- Product category selection
+- Dynamic product filtering
+- Horizontal category navigation
+- Grid-based product display
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Product Details Screen
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- Dynamic routing using Expo Router
+- Product information display
+- Add to Cart functionality
 
-## Get a fresh project
+### Cart Screen
 
-When you're ready, run:
+- View added products
+- Increase or decrease quantity
+- Remove products
+- Calculate total cart value
+- Clear entire cart
 
-```bash
-npm run reset-project
+### About Screen
+
+- Developer information
+- Technologies used
+- GitHub repository link
+
+---
+
+## Technologies Used
+
+- React Native
+- Expo
+- Expo Router
+- TypeScript
+- React Hooks
+  - useState
+  - useEffect
+  - useRef
+- React Context API
+- FlatList
+- ScrollView
+- Ionicons
+
+---
+
+## Concepts Demonstrated
+
+This project was created to demonstrate the following React Native concepts:
+
+- Bottom Tab Navigation
+- Expo Router Navigation
+- Dynamic Routes
+- Vector Icons (Ionicons)
+- Image Carousel / Slider
+- Auto Scrolling Banner
+- Pagination Dots
+- FlatList Rendering
+- Grid Layout
+- Reusable Product Cards
+- Responsive Design
+- Global State Management using Context API
+- React Hooks
+
+---
+
+## Project Structure
+
+```text
+app
+│
+├── _layout.tsx
+│
+├── (tabs)
+│   ├── _layout.tsx
+│   ├── home.tsx
+│   ├── categories.tsx
+│   ├── cart.tsx
+│   └── about.tsx
+│
+└── product
+    └── [id].tsx
+
+components
+│
+├── BannerCarousel.tsx
+└── ProductCard.tsx
+
+context
+│
+└── CartContext.tsx
+
+data
+│
+├── banners.ts
+├── categories.ts
+└── products.ts
+
+types
+│
+└── index.ts
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-### Other setup steps
+## Installation
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+```bash
+// Clone the Repository
+git clone https://github.com/CoolSunflower/ShopEase
 
-## Learn more
+// Navigate to Project Folder
+cd ShopEase
 
-To learn more about developing your project with Expo, look at the following resources:
+// Install Dependencies
+npm install
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+// Start Development Server
+npx expo start
+```
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## Screens
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- Home: Displays promotional banners, featured products, and trending products.
+- Categories: Allows users to browse products by category.
+- Product Details: Displays product information and allows products to be added to the cart.
+- Cart: Displays selected products and cart summary.
+- About: Displays project and developer information.
+
+---
+
+## Future Improvements
+
+- Product search functionality
+- Favorites/Wishlist feature
+- Product reviews and ratings
+- Persistent storage using AsyncStorage
+- Backend integration
+- User authentication
+- Checkout workflow
+
+---
+
+## Author
+
+Adarsh Gupta
+GitHub: https://github.com/CoolSunflower/
+
+---
+
+## License
+
+This project was developed for educational purposes as part of a React Native Bootcamp assignment.
